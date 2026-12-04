@@ -1,0 +1,230 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13cc
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2ef8
+entry 0x403c88f8
+I (24) boot: ESP-IDF v6.1.1 2nd stage bootloader
+I (25) boot: compile time Dec  4 2026 18:51:11
+I (25) boot: chip revision: v0.2
+I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+I (29) boot.esp32s3: SPI Mode       : DIO
+I (32) boot.esp32s3: SPI Flash Size : 16MB
+I (36) boot: Partition Table:
+I (39) boot: ## Label            Usage          Type ST Offset   Length
+I (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (52) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (58) boot:  2 factory          factory app      00 00 00010000 00100000
+I (65) esp_image: segment 0: paddr=00010020 vaddr=3c010020 size=07930h ( 31024) map
+I (78) esp_image: segment 1: paddr=00017958 vaddr=3fc8fa00 size=02f28h ( 12072) load
+I (82) esp_image: segment 2: paddr=0001a888 vaddr=40374000 size=05790h ( 22416) load
+I (92) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=0f140h ( 61760) map
+I (106) esp_image: segment 4: paddr=0002f168 vaddr=40379790 size=0620ch ( 25100) load
+I (112) esp_image: segment 5: paddr=0003537c vaddr=50000000 size=00024h (    36) load
+I (117) boot: Loaded app from partition at offset 0x10000
+I (126) cpu_start: Multicore app
+I (135) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (136) cpu_start: Pro cpu start user code
+I (136) cpu_start: cpu freq: 160000000 Hz
+I (137) app_init: Application information:
+I (141) app_init: Project name:     Lesson_6_7
+I (145) app_init: App version:      1
+I (149) app_init: Compile time:     Dec  4 2026 18:51:13
+I (154) app_init: ELF file SHA256:  35f1e9464...
+I (158) app_init: ESP-IDF:          v6.1.1
+I (162) efuse_init: Min chip rev:     v0.0
+I (166) efuse_init: Max chip rev:     v0.99 
+I (170) efuse_init: Chip rev:         v0.2
+I (173) heap_init: Initializing. RAM available for dynamic allocation:
+I (180) heap_init: At 3FC94AB0 len 00054C60 (339 KiB): RAM
+I (185) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (190) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (195) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (201) spi_flash: detected chip: mxic
+I (204) spi_flash: flash io: dio
+I (207) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (213) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (220) main_task: Started on CPU0
+I (220) main_task: Calling app_main()
+I (230) main_task: Returned from app_main()
+temperature: avg=24.6 min=21.1 max=29.5 n=20 | humidity: avg=54.2 min=40.8 max=69.8 n=21 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.9 min=20.3 max=29.9 n=40 | humidity: avg=53.4 min=40.3 max=69.4 n=19 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.4 min=20.1 max=29.4 n=40 | humidity: avg=56.0 min=41.1 max=69.7 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.3 min=20.3 max=29.8 n=20 | humidity: avg=59.1 min=59.1 max=59.1 n=1 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.3 min=20.7 max=29.6 n=20 | humidity: avg=55.3 min=42.1 max=69.3 n=19 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.6 min=20.0 max=29.6 n=20 | humidity: avg=54.2 min=40.2 max=69.2 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.7 min=20.2 max=29.7 n=20 | humidity: avg=54.8 min=40.2 max=69.3 n=28 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.0 max=29.8 n=40 | humidity: avg=57.8 min=42.2 max=69.6 n=32 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.5 min=20.0 max=29.9 n=20 | humidity: avg=54.4 min=40.0 max=69.6 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.1 min=20.3 max=29.1 n=20 | humidity: avg=55.5 min=40.6 max=69.1 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.2 max=28.4 n=20 | humidity: avg=55.1 min=41.3 max=68.6 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.4 min=20.9 max=29.7 n=20 | humidity: avg=54.0 min=40.0 max=68.8 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.4 min=20.1 max=29.2 n=20 | humidity: avg=55.3 min=40.5 max=69.0 n=26 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.5 min=20.1 max=29.4 n=40 | humidity: avg=56.7 min=40.0 max=68.2 n=22 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.3 min=20.1 max=29.9 n=40 | humidity: avg=53.9 min=41.4 max=69.2 n=32 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.4 min=20.2 max=29.6 n=20 | humidity: avg=53.9 min=40.2 max=69.0 n=25 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.8 min=20.0 max=29.7 n=40 | humidity: avg=49.5 min=41.2 max=62.5 n=4 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.7 min=20.2 max=29.8 n=20 | humidity: avg=52.6 min=40.9 max=66.2 n=11 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.6 min=20.0 max=29.9 n=40 | humidity: avg=55.8 min=40.3 max=68.7 n=20 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.2 min=21.5 max=29.5 n=20 | humidity: avg=57.5 min=45.1 max=69.9 n=22 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.0 min=20.0 max=29.8 n=40 | humidity: avg=56.1 min=41.6 max=69.5 n=38 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.8 min=20.3 max=29.9 n=20 | humidity: avg=54.5 min=46.8 max=68.4 n=4 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.8 min=20.4 max=29.5 n=20 | humidity: avg=57.0 min=47.5 max=64.2 n=5 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.6 min=20.0 max=29.8 n=40 | humidity: avg=53.4 min=41.6 max=68.8 n=31 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.4 min=20.1 max=28.6 n=20 | humidity: avg=54.5 min=41.2 max=69.9 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.1 min=20.1 max=28.8 n=20 | humidity: avg=52.4 min=40.1 max=66.7 n=18 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.1 min=20.9 max=29.3 n=20 | humidity: avg=41.0 min=41.0 max=41.0 n=1 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.4 min=20.0 max=29.7 n=40 | humidity: avg=50.6 min=42.6 max=64.6 n=21 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.0 min=20.8 max=29.0 n=20 | humidity: avg=51.5 min=41.2 max=62.6 n=8 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.9 min=21.0 max=28.8 n=20 | humidity: avg=54.1 min=44.0 max=68.2 n=12 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.0 min=20.6 max=29.9 n=40 | humidity: avg=55.3 min=40.4 max=67.3 n=20 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.9 min=20.6 max=29.9 n=20 | humidity: avg=57.5 min=41.4 max=69.0 n=27 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.1 min=20.1 max=29.9 n=40 | humidity: avg=52.9 min=40.4 max=68.9 n=33 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.5 min=20.2 max=29.9 n=20 | humidity: avg=55.7 min=41.2 max=67.9 n=10 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.2 min=20.8 max=29.1 n=20 | humidity: avg=52.2 min=42.3 max=67.8 n=7 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.0 max=29.7 n=40 | humidity: avg=56.2 min=41.9 max=69.1 n=11 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.6 min=20.1 max=29.9 n=40 | humidity: avg=59.3 min=49.3 max=65.4 n=3 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.2 max=29.2 n=20 | humidity: avg=51.5 min=42.2 max=63.5 n=9 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.0 min=20.0 max=29.9 n=20 | humidity: avg=55.1 min=40.9 max=68.4 n=21 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.3 min=20.1 max=29.7 n=40 | humidity: avg=58.1 min=44.0 max=69.1 n=29 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.3 min=20.0 max=29.6 n=40 | humidity: avg=51.7 min=41.2 max=67.2 n=30 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.1 min=20.7 max=29.1 n=20 | humidity: avg=54.1 min=41.7 max=66.9 n=21 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.1 min=20.0 max=29.7 n=40 | humidity: avg=54.4 min=40.7 max=69.9 n=39 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.1 min=20.2 max=29.7 n=20 | humidity: avg=54.5 min=40.2 max=69.3 n=35 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.9 min=20.2 max=29.8 n=40 | humidity: avg=56.0 min=44.8 max=68.7 n=5 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.2 min=20.1 max=29.9 n=40 | humidity: avg=55.5 min=40.4 max=69.9 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.9 min=20.0 max=29.9 n=20 | humidity: avg=55.5 min=40.5 max=69.0 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.7 min=20.0 max=29.9 n=20 | humidity: avg=61.4 min=55.2 max=68.2 n=8 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.4 min=20.0 max=29.6 n=20 | humidity: avg=56.5 min=41.0 max=69.4 n=12 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.5 min=20.1 max=29.6 n=20 | humidity: avg=56.1 min=41.4 max=68.2 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.0 min=20.1 max=27.9 n=20 | humidity: avg=53.8 min=40.2 max=69.8 n=36 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.0 min=20.0 max=29.4 n=40 | humidity: avg=55.4 min=40.0 max=68.6 n=10 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.1 min=20.3 max=29.8 n=40 | humidity: avg=56.0 min=45.9 max=69.3 n=11 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.6 min=20.1 max=29.2 n=20 | humidity: avg=52.8 min=43.9 max=65.9 n=3 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.1 min=20.4 max=28.7 n=20 | humidity: avg=54.0 min=40.3 max=62.2 n=4 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.6 min=20.1 max=29.5 n=20 | humidity: avg=58.0 min=45.1 max=69.0 n=16 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.4 min=20.3 max=29.4 n=20 | humidity: avg=54.4 min=40.2 max=69.2 n=33 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.6 min=20.2 max=29.9 n=40 | humidity: avg=54.7 min=40.8 max=69.5 n=27 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.5 min=20.3 max=29.7 n=20 | humidity: avg=55.8 min=40.2 max=69.9 n=40 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.7 min=20.8 max=29.7 n=20 | humidity: avg=54.8 min=40.7 max=67.7 n=19 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=25.0 min=20.9 max=29.6 n=20 | humidity: avg=45.5 min=45.5 max=45.5 n=1 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.0 max=29.6 n=20 | humidity: avg=56.6 min=41.1 max=68.8 n=16 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.6 min=20.3 max=29.3 n=20 | humidity: avg=60.4 min=49.9 max=69.0 n=4 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=26.2 min=20.4 max=29.3 n=20 | humidity: avg=53.0 min=41.5 max=67.9 n=15 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.7 min=20.3 max=29.1 n=20 | humidity: avg=52.1 min=50.0 max=54.2 n=2 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+No data yet | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0
+temperature: avg=24.3 min=20.1 max=29.4 n=40 | humidity: avg=55.7 min=40.1 max=69.4 n=23 | free heap: 398000 | min free heap: 393796
+  stack free (bytes): temp=888 hum=888 report=1112 | dropped: temp=0 hum=0

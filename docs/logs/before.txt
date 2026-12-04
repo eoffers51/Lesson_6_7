@@ -1,0 +1,230 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13cc
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2ef8
+entry 0x403c88f8
+I (24) boot: ESP-IDF v6.1.1 2nd stage bootloader
+I (25) boot: compile time Dec  4 2026 18:51:11
+I (25) boot: chip revision: v0.2
+I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+I (29) boot.esp32s3: SPI Mode       : DIO
+I (32) boot.esp32s3: SPI Flash Size : 16MB
+I (36) boot: Partition Table:
+I (39) boot: ## Label            Usage          Type ST Offset   Length
+I (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (52) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (58) boot:  2 factory          factory app      00 00 00010000 00100000
+I (65) esp_image: segment 0: paddr=00010020 vaddr=3c010020 size=07858h ( 30808) map
+I (78) esp_image: segment 1: paddr=00017880 vaddr=3fc90200 size=02f68h ( 12136) load
+I (82) esp_image: segment 2: paddr=0001a7f0 vaddr=40374000 size=05828h ( 22568) load
+I (92) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=0f0f0h ( 61680) map
+I (106) esp_image: segment 4: paddr=0002f118 vaddr=40379828 size=06978h ( 27000) load
+I (112) esp_image: segment 5: paddr=00035a98 vaddr=50000000 size=00024h (    36) load
+I (118) boot: Loaded app from partition at offset 0x10000
+I (126) cpu_start: Multicore app
+I (135) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (136) cpu_start: Pro cpu start user code
+I (136) cpu_start: cpu freq: 160000000 Hz
+I (137) app_init: Application information:
+I (141) app_init: Project name:     Lesson_6_7
+I (145) app_init: App version:      1
+I (148) app_init: Compile time:     Dec  4 2026 18:51:13
+I (154) app_init: ELF file SHA256:  402a5b69d...
+I (158) app_init: ESP-IDF:          v6.1.1
+I (162) efuse_init: Min chip rev:     v0.0
+I (165) efuse_init: Max chip rev:     v0.99 
+I (169) efuse_init: Chip rev:         v0.2
+I (173) heap_init: Initializing. RAM available for dynamic allocation:
+I (180) heap_init: At 3FC93B50 len 00055BC0 (342 KiB): RAM
+I (185) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (190) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (195) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (201) spi_flash: detected chip: mxic
+I (204) spi_flash: flash io: dio
+I (207) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (213) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (220) main_task: Started on CPU0
+I (220) main_task: Calling app_main()
+I (230) main_task: Returned from app_main()
+[instr] free=380820 min_free=376600 stack_free temp=7520 hum=7524 report=3352
+temperature: avg=25.4 min=20.5 max=29.9 n=20 | humidity: avg=53.6 min=40.8 max=69.3 n=38 | free heap: 380560
+[instr] free=380980 min_free=376596 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=380548 min_free=376344 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.6 min=20.0 max=28.6 n=39 | humidity: avg=51.1 min=40.2 max=69.3 n=22 | free heap: 380288
+[instr] free=380720 min_free=376344 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=380300 min_free=376340 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.2 min=20.0 max=29.7 n=39 | humidity: avg=50.3 min=40.2 max=66.0 n=19 | free heap: 380040
+[instr] free=380300 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.4 min=20.2 max=29.2 n=19 | humidity: avg=56.7 min=41.5 max=69.1 n=39 | free heap: 380040
+[instr] free=380300 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.7 max=29.7 n=19 | humidity: avg=57.9 min=40.7 max=69.6 n=39 | free heap: 380040
+[instr] free=380300 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.7 min=20.4 max=29.7 n=19 | humidity: avg=51.3 min=40.1 max=67.3 n=39 | free heap: 380040
+[instr] free=380320 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.7 min=20.1 max=29.2 n=19 | humidity: avg=53.5 min=40.1 max=69.7 n=34 | free heap: 380060
+[instr] free=380460 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=380016 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.9 min=20.1 max=29.5 n=39 | humidity: avg=55.4 min=42.1 max=69.5 n=25 | free heap: 379756
+[instr] free=380040 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.2 max=29.2 n=19 | humidity: avg=54.0 min=41.3 max=69.9 n=39 | free heap: 379780
+[instr] free=380040 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.2 min=20.0 max=29.5 n=19 | humidity: avg=55.3 min=40.2 max=69.9 n=39 | free heap: 379780
+[instr] free=380056 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.2 min=20.0 max=28.4 n=19 | humidity: avg=54.4 min=40.2 max=67.2 n=35 | free heap: 379796
+[instr] free=380200 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=379760 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.0 min=20.0 max=29.6 n=39 | humidity: avg=56.7 min=41.3 max=69.1 n=24 | free heap: 379500
+[instr] free=379780 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.6 max=29.4 n=19 | humidity: avg=52.7 min=40.3 max=68.8 n=39 | free heap: 379520
+[instr] free=379780 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.2 min=20.1 max=29.9 n=19 | humidity: avg=57.0 min=40.5 max=69.3 n=39 | free heap: 379520
+[instr] free=379940 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=379520 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.8 min=20.0 max=29.9 n=39 | humidity: avg=53.9 min=40.4 max=66.9 n=19 | free heap: 379260
+[instr] free=379664 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=26.4 min=22.1 max=29.9 n=19 | humidity: avg=56.0 min=54.3 max=57.7 n=2 | free heap: 379404
+[instr] free=379628 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.4 min=20.4 max=29.1 n=19 | humidity: avg=55.5 min=42.8 max=67.7 n=12 | free heap: 379368
+[instr] free=379680 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=379236 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.1 min=20.1 max=29.8 n=39 | humidity: avg=54.5 min=41.6 max=69.6 n=25 | free heap: 378976
+[instr] free=379260 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.7 min=20.1 max=28.9 n=19 | humidity: avg=53.1 min=40.2 max=69.9 n=39 | free heap: 379000
+[instr] free=379260 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.6 min=20.0 max=29.4 n=19 | humidity: avg=56.2 min=41.7 max=69.2 n=39 | free heap: 379000
+[instr] free=379404 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=26.0 min=20.2 max=29.9 n=19 | humidity: avg=49.6 min=41.1 max=54.6 n=3 | free heap: 379144
+[instr] free=379340 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.4 min=20.1 max=29.5 n=19 | humidity: avg=52.1 min=40.8 max=67.1 n=16 | free heap: 379080
+[instr] free=379320 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.4 min=20.5 max=29.7 n=19 | humidity: avg=53.7 min=41.0 max=69.6 n=24 | free heap: 379060
+[instr] free=379420 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=379000 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.9 min=20.1 max=29.3 n=39 | humidity: avg=58.9 min=40.4 max=69.2 n=18 | free heap: 378740
+[instr] free=379160 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=378788 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.5 min=20.0 max=29.9 n=39 | humidity: avg=54.9 min=41.8 max=67.8 n=7 | free heap: 378528
+[instr] free=378856 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.4 min=20.2 max=29.9 n=19 | humidity: avg=52.8 min=40.3 max=67.0 n=10 | free heap: 378596
+[instr] free=378740 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.4 min=20.7 max=28.5 n=19 | humidity: avg=53.5 min=40.1 max=69.1 n=39 | free heap: 378480
+[instr] free=378900 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=378476 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.4 min=20.0 max=29.9 n=39 | humidity: avg=53.5 min=41.3 max=67.3 n=20 | free heap: 378216
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.7 min=20.1 max=29.9 n=19 | humidity: avg=55.3 min=41.2 max=68.3 n=39 | free heap: 378220
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.3 min=20.7 max=29.8 n=19 | humidity: avg=56.2 min=40.1 max=68.3 n=39 | free heap: 378220
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.4 min=20.2 max=28.8 n=19 | humidity: avg=54.4 min=40.2 max=69.2 n=39 | free heap: 378220
+[instr] free=378612 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.6 min=20.5 max=28.0 n=19 | humidity: avg=56.5 min=48.7 max=68.0 n=6 | free heap: 378352
+[instr] free=378584 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.6 min=20.0 max=29.9 n=19 | humidity: avg=58.8 min=44.1 max=68.8 n=13 | free heap: 378324
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.8 min=20.1 max=29.1 n=19 | humidity: avg=56.0 min=40.0 max=69.2 n=39 | free heap: 378220
+[instr] free=378568 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.7 min=20.0 max=29.9 n=19 | humidity: avg=56.6 min=42.4 max=69.3 n=17 | free heap: 378308
+[instr] free=378624 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.9 min=20.5 max=29.1 n=19 | humidity: avg=43.2 min=42.5 max=43.9 n=2 | free heap: 378364
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.0 min=20.2 max=28.4 n=19 | humidity: avg=55.8 min=40.3 max=69.4 n=39 | free heap: 378220
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.8 min=22.5 max=29.8 n=19 | humidity: avg=56.8 min=40.7 max=69.7 n=39 | free heap: 378220
+[instr] free=378480 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.1 min=21.5 max=29.1 n=19 | humidity: avg=54.0 min=40.0 max=69.5 n=39 | free heap: 378220
+[instr] free=378560 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.7 max=28.7 n=19 | humidity: avg=58.6 min=43.6 max=68.3 n=19 | free heap: 378300
+[instr] free=378640 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=378152 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.9 min=20.4 max=29.6 n=39 | humidity: avg=55.4 min=41.8 max=69.7 n=36 | free heap: 377892
+[instr] free=378380 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=377956 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.5 min=20.5 max=29.9 n=39 | humidity: avg=52.9 min=40.2 max=69.4 n=20 | free heap: 377696
+[instr] free=378120 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=377764 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.4 min=20.3 max=29.5 n=39 | humidity: avg=68.5 min=68.5 max=68.5 n=1 | free heap: 377504
+[instr] free=377844 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.7 min=20.1 max=29.6 n=19 | humidity: avg=49.5 min=45.3 max=51.6 n=3 | free heap: 377584
+[instr] free=377744 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.1 min=20.0 max=28.7 n=19 | humidity: avg=53.3 min=40.0 max=67.3 n=28 | free heap: 377484
+[instr] free=377860 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=377456 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.8 min=20.5 max=29.5 n=39 | humidity: avg=50.5 min=41.6 max=63.6 n=15 | free heap: 377196
+[instr] free=377600 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=377180 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.3 min=21.2 max=29.9 n=39 | humidity: avg=54.7 min=41.4 max=69.1 n=17 | free heap: 376920
+[instr] free=377340 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=376972 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.3 min=20.1 max=29.9 n=39 | humidity: avg=60.7 min=50.4 max=67.7 n=6 | free heap: 376712
+[instr] free=377024 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.9 min=20.9 max=28.9 n=19 | humidity: avg=55.1 min=42.6 max=69.3 n=13 | free heap: 376764
+[instr] free=376920 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.3 max=29.7 n=19 | humidity: avg=55.9 min=43.1 max=69.2 n=39 | free heap: 376660
+[instr] free=376920 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.8 min=21.5 max=28.5 n=19 | humidity: avg=55.8 min=40.3 max=69.5 n=39 | free heap: 376660
+[instr] free=376920 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.9 min=20.1 max=29.6 n=19 | humidity: avg=53.4 min=40.2 max=69.2 n=39 | free heap: 376660
+[instr] free=376920 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.6 min=20.5 max=28.7 n=19 | humidity: avg=53.2 min=40.0 max=68.1 n=39 | free heap: 376660
+[instr] free=377020 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.7 min=21.0 max=29.8 n=19 | humidity: avg=51.9 min=40.9 max=69.7 n=14 | free heap: 376760
+[instr] free=377056 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.2 min=20.4 max=29.9 n=19 | humidity: avg=54.1 min=43.7 max=63.9 n=5 | free heap: 376796
+[instr] free=377064 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=23.8 min=20.3 max=29.5 n=19 | humidity: avg=62.0 min=55.8 max=68.2 n=2 | free heap: 376804
+[instr] free=377048 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.7 min=20.8 max=29.5 n=19 | humidity: avg=51.9 min=41.9 max=68.8 n=7 | free heap: 376788
+[instr] free=377080 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=376708 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.1 min=20.9 max=29.6 n=39 | humidity: avg=54.7 min=44.9 max=67.3 n=7 | free heap: 376448
+[instr] free=376804 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=26.8 min=20.5 max=29.9 n=19 | humidity: avg=50.8 min=40.5 max=69.4 n=3 | free heap: 376544
+[instr] free=376704 min_free=376336 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.0 min=20.0 max=28.6 n=19 | humidity: avg=55.6 min=41.5 max=68.6 n=28 | free heap: 376444
+[instr] free=376820 min_free=376280 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=376456 min_free=376280 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.1 min=20.3 max=29.9 n=39 | humidity: avg=60.5 min=56.3 max=67.3 n=5 | free heap: 376196
+[instr] free=376532 min_free=376136 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.9 min=20.6 max=29.4 n=19 | humidity: avg=58.7 min=46.4 max=68.8 n=6 | free heap: 376272
+[instr] free=376400 min_free=376136 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.2 min=21.0 max=29.5 n=19 | humidity: avg=55.4 min=40.2 max=69.5 n=39 | free heap: 376140
+[instr] free=376400 min_free=375972 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.5 min=20.2 max=29.8 n=19 | humidity: avg=57.6 min=40.5 max=69.0 n=39 | free heap: 376140
+[instr] free=376400 min_free=375972 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.4 min=20.1 max=29.7 n=19 | humidity: avg=54.3 min=41.5 max=68.6 n=39 | free heap: 376140
+[instr] free=376424 min_free=375972 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=24.2 min=20.4 max=29.9 n=19 | humidity: avg=54.8 min=40.0 max=68.2 n=33 | free heap: 376164
+[instr] free=376560 min_free=375972 stack_free temp=7520 hum=7524 report=3112
+No data yet
+[instr] free=376112 min_free=375972 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.3 min=20.1 max=29.5 n=39 | humidity: avg=55.4 min=40.7 max=69.9 n=26 | free heap: 375852
+[instr] free=376140 min_free=375764 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.1 min=20.9 max=29.5 n=19 | humidity: avg=53.8 min=40.1 max=69.7 n=39 | free heap: 375880
+[instr] free=376140 min_free=375712 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.6 min=20.3 max=29.7 n=19 | humidity: avg=54.3 min=40.0 max=69.3 n=39 | free heap: 375880
+[instr] free=376140 min_free=375712 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.5 min=21.4 max=29.9 n=19 | humidity: avg=57.1 min=43.9 max=69.8 n=39 | free heap: 375880
+[instr] free=376268 min_free=375712 stack_free temp=7520 hum=7524 report=3112
+temperature: avg=25.3 min=20.1 max=29.5 n=19 | humidity: avg=56.9 min=44.2 max=68.5 n=7 | free heap: 376008
